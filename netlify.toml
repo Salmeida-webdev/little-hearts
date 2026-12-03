@@ -7,6 +7,7 @@
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
     Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+    Content-Security-Policy = "script-src 'self' 'sha256-rIuv9q8olzHotMNSGZCjRIbFdzG6EOwRxLw48EceqCo='; object-src 'none'; base-uri 'self'"
 
 [[headers]]
   for = "/"
